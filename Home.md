@@ -1,2 +1,2 @@
-Welcome to the Desktop-inventory-manager wiki!
+
 жестьб  а что писать...
